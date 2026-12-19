@@ -30,8 +30,8 @@ Output: Pattern found at index 0, Pattern found at index 9, Pattern found at ind
 ```
 /*
 Program to implement Reverse a String
-Developed by: MUKESH R
-Register Number: 212223240100
+Developed by: JAWAHAR RAJ N
+Register Number: 212223240057
  */
 import java.util.Scanner;
 
